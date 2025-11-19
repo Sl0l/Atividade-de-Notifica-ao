@@ -2,6 +2,11 @@
   "expo": {
     "name": "notificacao",
     "slug": "notificacao",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "e6ca5e72-d486-4ac2-a01f-152e7761371f"
+      }
+    }
   }
 }
